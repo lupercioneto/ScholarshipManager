@@ -1,0 +1,20 @@
+# === NetBeans / Maven ===
+/nbproject/private/
+/build/
+/dist/
+/target/
+
+# === Arquivos de sistema ===
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# === Configurações de IDE ===
+/.nb-gradle/
+/.idea/
+/.vscode/
+*.iml
